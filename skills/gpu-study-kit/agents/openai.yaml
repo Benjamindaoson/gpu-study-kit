@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPU Study Kit"
+  short_description: "共享只读资源快照，隔离实验记录，比较并行策略和 GPU 卡时"
+  default_prompt: "用 $gpu-study-kit 核验可用算力并比较实验计划。"
+policy:
+  allow_implicit_invocation: true
