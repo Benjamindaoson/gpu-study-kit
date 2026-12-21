@@ -1,0 +1,15 @@
+{
+  "source": "SIMULATED",
+  "timestamp": 1700000000,
+  "gpus": [
+    {
+      "node": "worker-a",
+      "index": 0,
+      "memory_used_mib": 0,
+      "util_pct": 0,
+      "processes": 0,
+      "scheduler": "idle",
+      "reserved": false
+    }
+  ]
+}
